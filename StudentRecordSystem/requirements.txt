@@ -1,0 +1,17 @@
+# Student Record System - Requirements
+# All dependencies are built-in with Python, no external packages needed
+
+# Built-in modules used:
+# - tkinter: GUI framework
+# - sqlite3: Database management
+# - datetime: Date/time handling
+# - os: Operating system operations
+
+# To run this application:
+# 1. Make sure Python 3.7+ is installed
+# 2. Run: python main.py
+
+# Optional - for enhanced features in future:
+# pip install pandas  # For CSV export
+# pip install openpyxl  # For Excel export
+# pip install pillow  # For image handling
